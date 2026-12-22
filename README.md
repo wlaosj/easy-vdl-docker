@@ -1,13 +1,8 @@
 # 🚀 Easy-VDL 综合媒体资源管理平台
 
-<table>
-  <tr>
-    <td><img src="https://img.shields.io/badge/📅%20已持续维护-519天-brightgreen?style=flat-square" alt="已持续维护"></td>
-    <td><a href="https://hub.docker.com/r/easynashub/easy-vdl"><img src="https://img.shields.io/docker/pulls/easynashub/easy-vdl?style=flat-square&color=orange" alt="Docker Pulls"></a></td>
-    <td><img src="https://img.shields.io/badge/Platform-x86_64-blue?style=flat-square" alt="Platform Support"></td>
-    <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-  </tr>
-</table>
+![已持续维护](https://img.shields.io/badge/已持续维护-519天-brightgreen?style=flat-square)
+[![Docker Pulls](https://img.shields.io/docker/pulls/easynashub/easy-vdl?style=flat-square&color=orange)](https://hub.docker.com/r/easynashub/easy-vdl)
+![Platform](https://img.shields.io/badge/Platform-x86__64-blue?style=flat-square)
 
 **一款集全平台解析订阅、直播录制、AI 实时同传、高光智能剪辑、GPU 硬件加速与媒体服务器联动的可视化内容管理平台。**
 
